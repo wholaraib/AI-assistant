@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Ollama model files (large, re-download with `ollama pull`)
+models/
+
+# macOS
+.DS_Store
